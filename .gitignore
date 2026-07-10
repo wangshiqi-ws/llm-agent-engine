@@ -1,0 +1,25 @@
+# 编译产物
+build/
+*.o
+*.a
+*.so
+*.exe
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# 模型文件（太大，不能上传）
+models/
+*.gguf
+*.gquf
+
+# 日志
+*.log
+output.log
+
+# IDE
+.vscode/
+.idea/
